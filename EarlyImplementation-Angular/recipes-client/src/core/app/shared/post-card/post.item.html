@@ -1,0 +1,28 @@
+
+
+<div class="bg-white rounded-lg shadow overflow-hidden">
+  <!-- Медиа -->
+  <div class="w-full aspect-video bg-black">
+    <ng-container>
+      <video controls class="w-full h-full object-cover">
+        <source [src]="post?.mediaUnit?.video" type="video/mp4" />
+      </video>
+    </ng-container>
+  </div>
+
+  <!-- Действия -->
+  <div class="flex items-center gap-6 p-4 text-gray-700">
+    <button class="flex items-center gap-1 hover:text-red-500" (click)="onLike()">
+      ❤️ <span>{{ post?.socialData?.likes }}</span>
+    </button>
+
+    <button class="flex items-center gap-1 hover:text-red-500" (click)="onLike()">
+      - <span>{{ post?.socialData?.dislikes }}</span>
+    </button>
+  </div>
+
+  <!-- Заголовок -->
+  <div class="px-4 pb-4">
+    <h2 class="text-lg font-semibold">{{ post?.socialData }}</h2>
+  </div>
+</div>

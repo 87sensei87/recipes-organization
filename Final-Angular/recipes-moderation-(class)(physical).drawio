@@ -1,0 +1,259 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.9 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.9">
+  <diagram name="Diagram" id="aTdXDqbcGzjnzsh5q5WP">
+    <mxGraphModel dx="3013" dy="2271" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-1" value="recipes-moderator" style="shape=folder;fontStyle=1;tabWidth=450;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="-850" y="-1100" width="3400" height="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-2" value="src" style="shape=folder;fontStyle=1;tabWidth=440;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-1">
+          <mxGeometry x="10" y="30" width="3380" height="2160" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-185" value="app" style="shape=folder;fontStyle=1;tabWidth=440;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-2">
+          <mxGeometry x="10" y="30" width="3360" height="2120" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-188" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Component({ selector: &#39;app-root&#39;,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: initial; font-weight: normal;&quot;&gt;template: &#39;...&#39; })&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;AppComponent&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ &lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-185">
+          <mxGeometry x="550" y="30" width="520" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-190" value="Layout" style="shape=folder;fontStyle=1;tabWidth=100;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-185">
+          <mxGeometry x="10" y="110" width="3340" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-203" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Component({ selector: &#39;app-shell&#39;,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: initial; font-weight: normal;&quot;&gt;templateUrl: &#39;./app.html })&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;ShellLayout&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ &lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-190">
+          <mxGeometry x="10" y="30" width="520" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-229" value="features" style="shape=folder;fontStyle=1;tabWidth=140;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-185">
+          <mxGeometry x="10" y="230" width="3340" height="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-218" value="auth" style="shape=folder;fontStyle=1;tabWidth=100;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-229">
+          <mxGeometry x="10" y="30" width="3320" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-219" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Component({ selector: &#39;app-login&#39;,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: initial; font-weight: normal;&quot;&gt;templateUrl: &#39;./login.page.html })&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;LoginPage&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ &lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-218">
+          <mxGeometry x="10" y="30" width="520" height="238" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-220" value="- auth = inject(AuthSrvc)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="40" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-221" value="- router = inject(Router)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="66" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-222" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="92" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-223" value="+ data = { email: &#39; &#39;, password: &#39; &#39; }" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="100" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-224" value="+ loading = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="126" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-225" value="+ error = &#39; &#39;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="152" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-227" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="178" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-226" value="+ ngOnInit(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="186" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-228" value="+ submit(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-219">
+          <mxGeometry y="212" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-240" value="enums" style="shape=folder;fontStyle=1;tabWidth=100;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-229">
+          <mxGeometry x="10" y="320" width="3320" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-251" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Component({ selector: &#39;app-enum-form-dialog&#39;,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: initial; font-weight: normal;&quot;&gt;template: &#39;...&#39; })&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;EnumFormDialog&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ &lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-240">
+          <mxGeometry x="1070" y="30" width="520" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-252" value="+ constructor(public ref: MatDialogRef&amp;lt;EnumFormDialog, string&amp;gt;,&lt;div&gt;@Inject(MAT_DIALOG_DATA public data: { title: string; name: string }))&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-251">
+          <mxGeometry y="40" width="520" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-256" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-251">
+          <mxGeometry y="80" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-257" value="+ close(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-251">
+          <mxGeometry y="88" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-258" value="+ save(): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-251">
+          <mxGeometry y="114" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-270" value="&amp;lt;&amp;lt;type&amp;gt;&amp;gt;&lt;div&gt;&lt;b&gt;EnumType&lt;/b&gt;&lt;/div&gt;" style="html=1;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-240">
+          <mxGeometry x="2460" y="30" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-259" value="&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;/div&gt;EnumItem&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;nbsp;{ export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-240">
+          <mxGeometry x="2130" y="30" width="320" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-266" value="id: string | number" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-259">
+          <mxGeometry y="46" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-269" value="name: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-259">
+          <mxGeometry y="72" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-271" value="&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;/div&gt;Paged&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;T&amp;gt;&amp;nbsp;{ export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-240">
+          <mxGeometry x="1600" y="30" width="520" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-272" value="items: T[]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-271">
+          <mxGeometry y="46" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-274" value="page: number" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-271">
+          <mxGeometry y="72" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-275" value="pageSize: number" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-271">
+          <mxGeometry y="98" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-273" value="total: number" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-271">
+          <mxGeometry y="124" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-281" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Component({ selector: &#39;app-enums&#39;,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: initial; font-weight: normal;&quot;&gt;templateUrl: &#39;./enums.page.html })&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;EnumsPage&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ &lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-240">
+          <mxGeometry x="10" y="30" width="520" height="636" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-282" value="- route: inject(ActivatedRoute) { readonly }" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="40" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-283" value="- enums: inject(EnumsService) { readonly }" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="66" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-284" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="92" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-285" value="+ kind: EnumKind = &#39;ingredients&#39;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="100" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-286" value="+ q = &#39;&#39;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="126" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-287" value="+ page = 1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="152" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-291" value="+ pageSize = 20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="178" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-292" value="+ total = 0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="204" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-293" value="+ loading = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="230" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-294" value="+ form: { name: string; code?: string | null } = { name: &#39; &#39;, code: &#39; &#39; }" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="256" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-295" value="+ editId: string | number | null = null" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="282" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-296" value="+ data: EnumTime[] = []" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="308" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-288" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="334" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-289" value="&amp;lt;&amp;lt;get&amp;gt;&amp;gt; totalPages: number&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="342" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-297" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="368" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-290" value="+ search(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="376" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-298" value="+ prevPage(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="402" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-299" value="+ nextPage(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="428" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-300" value="+ startAdd(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="454" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-301" value="+ startEdit(item: EnumItem): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="480" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-302" value="+ save(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="506" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-303" value="+ delete(id: string | number): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="532" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-304" value="- fetch(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="558" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-305" value="- ngOnInit(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="584" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-306" value="- isActive(tab: EnumKind): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-281">
+          <mxGeometry y="610" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-333" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Injectable( { providedIn: &#39;root&#39; } )&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;EnumsService&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-240">
+          <mxGeometry x="540" y="30" width="520" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-334" value="- base = `${environment.apiUrl}/lookups` { readonly }" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-333">
+          <mxGeometry y="40" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-347" value="- adminBase = `${environment.apiUrl}/admin/lookups` { readonly }" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-333">
+          <mxGeometry y="66" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-335" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-333">
+          <mxGeometry y="92" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-340" value="+ list(kind: EnumKind, q = &#39; &#39;, page = 1, pageSize = 20): Observable&amp;lt;Paged&amp;lt;EnumItem&amp;gt;&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-333">
+          <mxGeometry y="100" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-348" value="+ update(kind: EnumKind, id: string | number, body: { name: string }): Observable&amp;lt;void&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-333">
+          <mxGeometry y="126" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-349" value="+ delete(kind: EnumKind, id: string | number): Observable&amp;lt;void&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-333">
+          <mxGeometry y="152" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-350" value="core" style="shape=folder;fontStyle=1;tabWidth=120;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-185">
+          <mxGeometry x="10" y="1260" width="3340" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-357" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Injectable( { providedIn: &#39;root&#39; } )&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;AuthSrvc&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-350">
+          <mxGeometry x="10" y="30" width="520" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-358" value="- http = inject(HttpClient)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-357">
+          <mxGeometry y="40" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-359" value="- base = &#39;${environment.apiUrl}/identity&#39;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-357">
+          <mxGeometry y="66" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-360" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-357">
+          <mxGeometry y="92" width="520" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-361" value="+ login(dto: Credentials): Observable&amp;lt;AuthResponse&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-357">
+          <mxGeometry y="100" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-363" value="+ logout(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-357">
+          <mxGeometry y="126" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-364" value="+ isLoggedIn(): boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-357">
+          <mxGeometry y="152" width="520" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-365" value="&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;/div&gt;Credentials&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;nbsp;{ export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-350">
+          <mxGeometry x="550" y="60" width="320" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-366" value="email: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-365">
+          <mxGeometry y="46" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-367" value="password: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-365">
+          <mxGeometry y="72" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-368" value="&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;/div&gt;AuthResponse&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;nbsp;{ export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-350">
+          <mxGeometry x="890" y="60" width="320" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-369" value="token?: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-368">
+          <mxGeometry y="46" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-370" value="accessToken?: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-368">
+          <mxGeometry y="72" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-371" value="jwt?: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-368">
+          <mxGeometry y="98" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-186" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;Component({ selector: &#39;app-root&#39;,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: initial; font-weight: normal;&quot;&gt;templateUrl: &#39;./app.html, styleUrl: &#39;./app.scss&#39; })&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;App&amp;nbsp;&lt;span style=&quot;font-weight: normal;&quot;&gt;{ &lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;export }&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-820" y="-1010" width="520" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="lXZ_p20Vofhh2Xj7wuEC-187" value="~ title: signal(&#39;recipes-moderator&#39;) { readonly }" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="lXZ_p20Vofhh2Xj7wuEC-186">
+          <mxGeometry y="40" width="520" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
